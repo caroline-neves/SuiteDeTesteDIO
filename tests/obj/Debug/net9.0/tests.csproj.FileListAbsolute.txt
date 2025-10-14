@@ -473,3 +473,6 @@
 /Users/marcusalexandre/Projetos Carol/ModuloSuitedeTestDIO/tests/bin/Debug/net9.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
 /Users/marcusalexandre/Projetos Carol/ModuloSuitedeTestDIO/tests/bin/Debug/net9.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
 /Users/marcusalexandre/Projetos Carol/ModuloSuitedeTestDIO/tests/bin/Debug/net9.0/runtimes/win/lib/net9.0/System.Security.Cryptography.Pkcs.dll
+/Users/marcusalexandre/Projetos Carol/ModuloSuitedeTestDIO/tests/obj/Debug/net9.0/tests.sourcelink.json
+/Users/marcusalexandre/Projetos Carol/ModuloSuitedeTestDIO/tests/bin/Debug/net9.0/AutoBogus.dll
+/Users/marcusalexandre/Projetos Carol/ModuloSuitedeTestDIO/tests/bin/Debug/net9.0/Bogus.dll

@@ -1,11 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "HrGSGAlzKEw=",
+  "dgSpecHash": "USJTpy3VcDA=",
   "success": true,
   "projectFilePath": "/Users/marcusalexandre/Projetos Carol/ModuloSuitedeTestDIO/tests/tests.csproj",
   "expectedPackageFiles": [
+    "/Users/marcusalexandre/.nuget/packages/autobogus/2.13.1/autobogus.2.13.1.nupkg.sha512",
     "/Users/marcusalexandre/.nuget/packages/azure.core/1.47.1/azure.core.1.47.1.nupkg.sha512",
     "/Users/marcusalexandre/.nuget/packages/azure.identity/1.14.2/azure.identity.1.14.2.nupkg.sha512",
+    "/Users/marcusalexandre/.nuget/packages/bogus/31.0.3/bogus.31.0.3.nupkg.sha512",
     "/Users/marcusalexandre/.nuget/packages/coverlet.collector/6.0.2/coverlet.collector.6.0.2.nupkg.sha512",
     "/Users/marcusalexandre/.nuget/packages/microsoft.aspnetcore.antiforgery/2.3.0/microsoft.aspnetcore.antiforgery.2.3.0.nupkg.sha512",
     "/Users/marcusalexandre/.nuget/packages/microsoft.aspnetcore.authentication/2.2.0/microsoft.aspnetcore.authentication.2.2.0.nupkg.sha512",
@@ -152,6 +154,7 @@
     "/Users/marcusalexandre/.nuget/packages/system.componentmodel.annotations/5.0.0/system.componentmodel.annotations.5.0.0.nupkg.sha512",
     "/Users/marcusalexandre/.nuget/packages/system.configuration.configurationmanager/9.0.4/system.configuration.configurationmanager.9.0.4.nupkg.sha512",
     "/Users/marcusalexandre/.nuget/packages/system.console/4.3.0/system.console.4.3.0.nupkg.sha512",
+    "/Users/marcusalexandre/.nuget/packages/system.data.datasetextensions/4.5.0/system.data.datasetextensions.4.5.0.nupkg.sha512",
     "/Users/marcusalexandre/.nuget/packages/system.diagnostics.debug/4.3.0/system.diagnostics.debug.4.3.0.nupkg.sha512",
     "/Users/marcusalexandre/.nuget/packages/system.diagnostics.diagnosticsource/8.0.1/system.diagnostics.diagnosticsource.8.0.1.nupkg.sha512",
     "/Users/marcusalexandre/.nuget/packages/system.diagnostics.eventlog/9.0.9/system.diagnostics.eventlog.9.0.9.nupkg.sha512",
